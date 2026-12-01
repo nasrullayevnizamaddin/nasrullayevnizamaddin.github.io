@@ -9,5 +9,14 @@
    },
    "until": "2027-01-31"
   }
+ ],
+ "codes2": [
+  {
+   "h": "abb193d873565b283ab265f6c7010f718ab610aac1a976bb9c3cae26a4fd0040",
+   "give": {
+    "prod": "noads"
+   },
+   "until": "2027-01-31"
+  }
  ]
 }
